@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: batch
+  batch:
+    job:
+      enabled: true
+    initialize-schema: always
